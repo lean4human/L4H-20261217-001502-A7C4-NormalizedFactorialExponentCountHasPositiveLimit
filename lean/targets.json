@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001502-A7C4-NormalizedFactorialExponentCountHasPositiveLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "18905c0380517849a4a49232512eac3271d0c5b141710ba4cda782152b9a664d",
+      "source": {
+        "revision": "8ca847c0c10df6923e759394d5fb98af0f44c88d",
+        "path": "README.md",
+        "sha256": "95a04c2ace0b97c675fd60f922ce0c2e69a0c415bab1a60969abc89d46b46013",
+        "authors": [
+          "Paul Erdős",
+          "J. L. Selfridge"
+        ],
+        "locator": "Section I, printed page 27 (PDF page 3), equation (4) and the surrounding paragraphs. Equation (1) and Theorem 1 on printed page 25 (PDF page 1) define the exponents and their count.",
+        "prior_credit": "Erdős states the conjectural limit in equation (4) of his 1982 paper. The joint result with Selfridge is Theorem 1, which gives two-sided bounds of the same order. Erdős Problems 912 attributes the question to both. Terence Tao later gave a heuristic prediction for the value of the constant using the Cramér model."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $h(n)$ count the distinct positive exponents in the prime factorization of $n!$. Determine whether there is a real constant $c>0$ such that\n\n$$\\lim_{n\\to\\infty}\\frac{h(n)}{\\sqrt{n/\\log n}}=c.$$",
+          "title": "A positive limit for the normalized count of distinct factorial exponents",
+          "value": "The target asks whether normalizing the count of distinct exponents by its proven order of growth gives a positive limit. The count links the multiplicities of prime factors in factorials to the distribution of primes."
+        },
+        "zh": {
+          "statement": "设 $h(n)$ 为 $n!$ 的素因数分解中不同正指数的个数。问是否存在实常数 $c>0$，使得\n\n$$\\lim_{n\\to\\infty}\\frac{h(n)}{\\sqrt{n/\\log n}}=c.$$",
+          "title": "阶乘素因数分解中不同指数个数的归一化正极限",
+          "value": "这一命题问的是，用已知的增长阶归一化后，不同指数的个数是否收敛到正数。该计数把阶乘中素因数的重数与素数的分布联系起来。"
+        }
+      }
+    }
+  }
 }
